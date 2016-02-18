@@ -14,3 +14,5 @@ Code: 25%<br>
 Validation: 10%<br>
 Peer Effort: 20%<br>
 Documentation: 20%<br>
+
+![](http://imgur.com/EG1aBLa)
