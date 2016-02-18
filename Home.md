@@ -1,6 +1,6 @@
 Both parts are in groups.
 
-Part 1 (due April 14) is making a site to tell students what CMSC courses they still need. It will use:
+Part 1 (due April 14) is making a site to tell students what CMSC courses they still need. It will use:<br>
 -HTML (any)
 -CSS
 -PHP
