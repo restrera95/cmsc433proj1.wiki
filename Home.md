@@ -1,8 +1,8 @@
 Both parts are in groups.
 
 Part 1 (due April 14) is making a site to tell students what CMSC courses they still need. It will use:<br>
--HTML (any)
--CSS
+-HTML (any)<br>
+-CSS<br>
 -PHP
 -MySQL
 
