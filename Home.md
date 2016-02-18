@@ -15,4 +15,4 @@ Validation: 10%<br>
 Peer Effort: 20%<br>
 Documentation: 20%<br>
 
-![](http://imgur.com/EG1aBLa)
+![](http://i.imgur.com/EG1aBLa.jpg)
