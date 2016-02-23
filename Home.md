@@ -1,5 +1,7 @@
 Both parts are in groups.
 
+We have to make a website to register a student for CMSC courses.
+
 Part 1 (due April 14) is making a site to tell students what CMSC courses they still need. It will use:<br>
 -HTML (any)<br>
 -CSS<br>
